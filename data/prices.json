@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:57:35Z",
+ "updated": "2026-12-07T03:59:49Z",
  "items": [
   {
    "id": "gold18",
@@ -42,18 +42,18 @@
    "en": "Gold ounce",
    "fa": "اونس جهانی",
    "unit": "usd",
-   "value": 3797.0,
-   "pct": 0,
-   "dir": "up"
+   "value": 3766.05,
+   "pct": 0.82,
+   "dir": "dn"
   },
   {
    "id": "btc",
    "en": "Bitcoin",
    "fa": "بیت‌کوین",
    "unit": "usd",
-   "value": 45792.0,
-   "pct": 2.23,
-   "dir": "dn"
+   "value": 47180.93,
+   "pct": 0.78,
+   "dir": "up"
   }
  ]
 }
