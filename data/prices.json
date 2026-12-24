@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T10:56:11Z",
+ "updated": "2026-12-24T17:30:28Z",
  "items": [
   {
    "id": "gold18",
    "en": "18K gold / gram",
    "fa": "طلای ۱۸ عیار / گرم",
    "unit": "toman",
-   "value": 24946900,
-   "pct": 0.36,
+   "value": 24931400,
+   "pct": 0.42,
    "dir": "dn"
   },
   {
@@ -15,35 +15,35 @@
    "en": "Emami coin",
    "fa": "سکه امامی",
    "unit": "toman",
-   "value": 252485000,
-   "pct": 0.09,
-   "dir": "up"
+   "value": 251620000,
+   "pct": 0.25,
+   "dir": "dn"
   },
   {
    "id": "usd",
    "en": "US dollar",
    "fa": "دلار",
    "unit": "toman",
-   "value": 289090,
-   "pct": 0.14,
-   "dir": "dn"
+   "value": 289710,
+   "pct": 0.07,
+   "dir": "up"
   },
   {
    "id": "eur",
    "en": "Euro",
    "fa": "یورو",
    "unit": "toman",
-   "value": 310540,
-   "pct": 0.05,
-   "dir": "dn"
+   "value": 311220,
+   "pct": 0.17,
+   "dir": "up"
   },
   {
    "id": "ounce",
    "en": "Gold ounce",
    "fa": "اونس جهانی",
    "unit": "usd",
-   "value": 3646.5,
-   "pct": 0.84,
+   "value": 3629.02,
+   "pct": 0.35,
    "dir": "up"
   },
   {
@@ -51,8 +51,8 @@
    "en": "Bitcoin",
    "fa": "بیت‌کوین",
    "unit": "usd",
-   "value": 48226.99,
-   "pct": 2.25,
+   "value": 49767.09,
+   "pct": 5.51,
    "dir": "up"
   }
  ]
