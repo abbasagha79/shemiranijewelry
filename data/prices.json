@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:14:48Z",
+ "updated": "2026-12-26T22:48:56Z",
  "items": [
   {
    "id": "gold18",
@@ -7,8 +7,8 @@
    "fa": "طلای ۱۸ عیار / گرم",
    "unit": "toman",
    "value": 24679100,
-   "pct": 1.02,
-   "dir": "dn"
+   "pct": 0,
+   "dir": "up"
   },
   {
    "id": "coin",
@@ -16,8 +16,8 @@
    "fa": "سکه امامی",
    "unit": "toman",
    "value": 248735000,
-   "pct": 1.16,
-   "dir": "dn"
+   "pct": 0,
+   "dir": "up"
   },
   {
    "id": "usd",
@@ -25,8 +25,8 @@
    "fa": "دلار",
    "unit": "toman",
    "value": 286200,
-   "pct": 1.23,
-   "dir": "dn"
+   "pct": 0,
+   "dir": "up"
   },
   {
    "id": "eur",
@@ -34,8 +34,8 @@
    "fa": "یورو",
    "unit": "toman",
    "value": 307810,
-   "pct": 1.11,
-   "dir": "dn"
+   "pct": 0,
+   "dir": "up"
   },
   {
    "id": "ounce",
@@ -51,9 +51,9 @@
    "en": "Bitcoin",
    "fa": "بیت‌کوین",
    "unit": "usd",
-   "value": 49446.76,
-   "pct": 0.05,
-   "dir": "up"
+   "value": 49051.1,
+   "pct": 0.74,
+   "dir": "dn"
   }
  ]
 }
